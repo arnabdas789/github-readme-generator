@@ -1,3 +1,5 @@
+> 🔥 **New:** Try [**Awesome GitHub Profile Suite**](https://github.com/arnabdas789/awesome-github-profile-templates) for 1-click templates & badge vault!
+
 # 🚀 GitHub README Generator
 
 🚀 **Live Demo:** https://arnabdas789.github.io/github-readme-generator/
