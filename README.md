@@ -1,13 +1,25 @@
-> 🔥 **New:** Try [**Awesome GitHub Profile Suite**](https://github.com/arnabdas789/awesome-github-profile-templates) for 1-click templates & badge vault!
+<div align="center">
 
-# 🚀 GitHub README Generator
+# ⚡ GitHub Profile README Generator
+### Instant Markdown profile builder with Shields.io badges & analytics cards
 
-🚀 **Live Demo:** https://arnabdas789.github.io/github-readme-generator/
+<p>
+  <a href="https://arnabdas789.github.io/github-readme-generator/"><img src="https://img.shields.io/badge/Live_Demo-Launch-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/ArnabX_App_Store-Explore-8B5CF6?style=for-the-badge" /></a>
+  <img src="https://img.shields.io/badge/Stack-JavaScript-Markdown-CSS3-0ea5e9?style=for-the-badge" />
+</p>
 
-![Screenshot](https://image.thum.io/get/width/800/https://arnabdas789.github.io/github-readme-generator/)
-Form bharo, ek click me sundar GitHub profile README banao. Copy ya download karo.
-## Features
-- Skills, theme, stats card auto
-- Copy + Download button
-- Mobile friendly
-⭐ Pasand aaye to star de dena!
+</div>
+
+---
+
+### 🚀 Overview & Access
+- **Live Web App:** [https://arnabdas789.github.io/github-readme-generator/](https://arnabdas789.github.io/github-readme-generator/)
+- **Source Repository:** [https://github.com/arnabdas789/github-readme-generator](https://github.com/arnabdas789/github-readme-generator)
+- **Part of:** [31-Pillar ArnabX Open-Source Ecosystem](https://github.com/arnabdas789)
+
+---
+
+<div align="center">
+  Built with ⚡ by <a href="https://github.com/arnabdas789">Arnab Das</a>
+</div>
